@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference this architecture or companion code, please cite our SBrT 2026 paper."
+title: "LLM-as-a-Judge for Dynamic Resource Allocation in Elastic Optical Networks — Companion Showcase"
+type: software
+authors:
+  - family-names: "Loureiro"
+    given-names: "Danilo"
+    affiliation: "Federal University of Pará (UFPA) — Applied Electromagnetism Laboratory (LEA)"
+repository-code: "https://github.com/Daniloloureiro/sbrt2026-optical-llm-judge"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "LLM-as-a-Judge Applied to Dynamic Resource Allocation in Elastic Optical Networks"
+  collection-title: "XLIV Simpósio Brasileiro de Telecomunicações e Processamento de Sinais (SBrT 2026)"
+  year: 2026
+  doi: "10.14209/sbrt.2026.1571299941"
+  authors:
+    - family-names: "Loureiro"
+      given-names: "Danilo"
+      affiliation: "Federal University of Pará (UFPA)"
